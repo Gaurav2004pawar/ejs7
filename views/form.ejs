@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EJS Form Handling</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gradient-to-r from-blue-100 to-purple-100 min-h-screen flex items-center justify-center">
+
+    <div class="bg-white shadow-2xl rounded-2xl p-10 w-full max-w-lg">
+
+        <!-- Heading -->
+        <div class="text-center mb-8">
+
+            <h1 class="text-4xl font-bold text-blue-600">
+                EJS Form Handling
+            </h1>
+
+            <p class="text-gray-500 mt-2">
+                GET and POST Method Example
+            </p>
+
+        </div>
+
+        <!-- GET FORM -->
+        <div class="mb-10">
+
+            <h2 class="text-2xl font-semibold text-green-600 mb-4">
+                GET Method Form
+            </h2>
+
+            <form action="/getData" method="GET" class="space-y-4">
+
+                <input 
+                    type="text" 
+                    name="name" 
+                    placeholder="Enter Name"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-400"
+                >
+
+                <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="Enter Email"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-400"
+                >
+
+                <button 
+                    type="submit"
+                    class="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold transition duration-300"
+                >
+                    Send GET
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- Divider -->
+        <hr class="my-8">
+
+        <!-- POST FORM -->
+        <div>
+
+            <h2 class="text-2xl font-semibold text-blue-600 mb-4">
+                POST Method Form
+            </h2>
+
+            <form action="/postData" method="POST" class="space-y-4">
+
+                <input 
+                    type="text" 
+                    name="name" 
+                    placeholder="Enter Name"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+
+                <input 
+                    type="email" 
+                    name="email" 
+                    placeholder="Enter Email"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+
+                <button 
+                    type="submit"
+                    class="w-full bg-blue-500 hover:bg-blue-600 text-white py-3 rounded-lg font-semibold transition duration-300"
+                >
+                    Send POST
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
