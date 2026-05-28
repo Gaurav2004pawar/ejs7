@@ -12,54 +12,9 @@
 
 <body class="bg-gradient-to-r from-blue-100 to-purple-100 min-h-screen flex items-center justify-center">
 
-    <div class="bg-white shadow-2xl rounded-2xl p-10 w-full max-w-lg">
+    
 
-        <!-- Heading -->
-        <div class="text-center mb-8">
-
-            <h1 class="text-4xl font-bold text-blue-600">
-                EJS Form Handling
-            </h1>
-
-            <p class="text-gray-500 mt-2">
-                GET and POST Method Example
-            </p>
-
-        </div>
-
-        <!-- GET FORM -->
-        <div class="mb-10">
-
-            <h2 class="text-2xl font-semibold text-green-600 mb-4">
-                GET Method Form
-            </h2>
-
-            <form action="/getData" method="GET" class="space-y-4">
-
-                <input 
-                    type="text" 
-                    name="name" 
-                    placeholder="Enter Name"
-                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-400"
-                >
-
-                <input 
-                    type="email" 
-                    name="email" 
-                    placeholder="Enter Email"
-                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-green-400"
-                >
-
-                <button 
-                    type="submit"
-                    class="w-full bg-green-500 hover:bg-green-600 text-white py-3 rounded-lg font-semibold transition duration-300"
-                >
-                    Send GET
-                </button>
-
-            </form>
-
-        </div>
+        
 
         <!-- Divider -->
         <hr class="my-8">
@@ -75,8 +30,8 @@
 
                 <input 
                     type="text" 
-                    name="name" 
-                    placeholder="Enter Name"
+                    name="FullName" 
+                    placeholder="Enter FullName"
                     class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 >
 
@@ -84,6 +39,12 @@
                     type="email" 
                     name="email" 
                     placeholder="Enter Email"
+                    class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+                <input 
+                    type="password" 
+                    name="password" 
+                    placeholder="Enter password"
                     class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-400"
                 >
 

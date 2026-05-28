@@ -31,22 +31,32 @@ app.get("/getData", (req, res) => {
     });
 
 });
-
+const users = [];
 // HANDLE POST FORM
 app.post("/postData", (req, res) => {
 
     console.log(req.body);
 
     // only one response
-    res.render("result", {
-        method: "POST",
-        name: req.body.name,
-        email: req.body.email
-    });
-
+    // res.render("result", {
+    //     method: "POST",
+    //     FullName: req.body.FullName,
+    //     email: req.body.email,
+    //     password: req.body.password
+    // });
+     const user = {
+        fullName: req.body.FullName,
+        email: req.body.email,
+        password: req.body.password
+    };
+    users.push(user);
+      res.render("result", { users });
 });
 
-const port = 4000;
+
+
+
+const port = 5000;
 
 app.listen(port, () => {
     console.log(`server is running on ${port}`);

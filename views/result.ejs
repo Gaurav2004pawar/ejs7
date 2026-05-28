@@ -1,65 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Result Page</title>
-
-    <!-- Tailwind CSS CDN -->
+    <title>Users List</title>
     <script src="https://cdn.tailwindcss.com"></script>
-
 </head>
-<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+<body class="bg-gray-100 p-10">
 
-    <div class="bg-white shadow-2xl rounded-2xl p-10 w-full max-w-md">
+    <h1 class="text-3xl font-bold text-center mb-8">
+        All Registered Users
+    </h1>
 
-        <div class="text-center mb-8">
-            <h1 class="text-3xl font-bold text-blue-600">
-                <%= method %> Method Data
-            </h1>
-
-            <p class="text-gray-500 mt-2">
-                User Information Details
-            </p>
-        </div>
-
-        <!-- User Card -->
-        <div class="space-y-5">
-
-            <div class="bg-gray-50 p-4 rounded-xl border">
-                <h2 class="text-gray-500 text-sm font-semibold">
-                    Full Name
-                </h2>
-
-                <p class="text-lg font-bold text-gray-800 mt-1">
-                    <%= name %>
-                </p>
+    <div class="max-w-3xl mx-auto">
+        <% users.map((user, index) => { %>
+            <div class="bg-white shadow-md rounded-lg p-4 mb-4">
+                <h2 class="font-bold">User <%= index + 1 %></h2>
+                <p><strong>Name:</strong> <%= user.fullName %></p>
+                <p><strong>Email:</strong> <%= user.email %></p>
+                <p><strong>Password:</strong> <%= user.password %></p>
             </div>
+        <% }) %>
 
-            <div class="bg-gray-50 p-4 rounded-xl border">
-                <h2 class="text-gray-500 text-sm font-semibold">
-                    Email Address
-                </h2>
-
-                <p class="text-lg font-bold text-gray-800 mt-1">
-                    <%= email %>
-                </p>
-            </div>
-
-        </div>
-
-        <!-- Button -->
-        <div class="mt-8 text-center">
-
-            <a href="/"
-               class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-semibold transition duration-300 shadow-lg">
-
-                Go Back
-
-            </a>
-
-        </div>
-
+        <a href="/"
+           class="bg-blue-500 text-white px-4 py-2 rounded">
+           Add New User
+        </a>
     </div>
 
 </body>
